@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "cheat_sheet_math",
+      "name": "Math Cheat Sheet",
+      "type": "cheat_sheet",
+      "class": "Mathematics",
+      "description": "Formulas and solutions for math",
+      "weight": 1,
+      "value": 50
+    },
+    {
+      "id": "key_math",
+      "name": "Mathematics Classroom Key",
+      "type": "key",
+      "class": "Mathematics",
+      "description": "Unlocks the math classroom",
+      "weight": 1,
+      "value": 0
+    },
+    {
+      "id": "cheat_sheet_english",
+      "name": "English Cheat Sheet",
+      "type": "cheat_sheet",
+      "class": "English Literature",
+      "description": "Essay templates and analysis notes",
+      "weight": 1,
+      "value": 50
+    },
+    {
+      "id": "coin_pouch",
+      "name": "Coin Pouch",
+      "type": "tool",
+      "description": "Holds extra coins",
+      "weight": 2,
+      "value": 10
+    }
+  ]
+}

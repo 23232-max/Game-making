@@ -1,0 +1,40 @@
+{
+  "locations": [
+    {
+      "id": "classroom_math",
+      "name": "Mathematics Classroom",
+      "position": [300, 200],
+      "type": "classroom",
+      "subject": "Mathematics",
+      "has_cheat_sheet": true
+    },
+    {
+      "id": "classroom_english",
+      "name": "English Classroom",
+      "position": [500, 200],
+      "type": "classroom",
+      "subject": "English Literature",
+      "has_cheat_sheet": true
+    },
+    {
+      "id": "cafeteria",
+      "name": "Cafeteria",
+      "position": [700, 400],
+      "type": "common_area",
+      "npcs": ["staff_001"]
+    },
+    {
+      "id": "principal_office",
+      "name": "Principal's Office",
+      "position": [100, 100],
+      "type": "office",
+      "npcs": ["principal_001"]
+    },
+    {
+      "id": "hallway_main",
+      "name": "Main Hallway",
+      "position": [500, 300],
+      "type": "hallway"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "npcs": [
+    {
+      "id": "teacher_001",
+      "name": "Mr. Smith",
+      "type": "teacher",
+      "subject": "Mathematics",
+      "position": [300, 200],
+      "detection_range": 250,
+      "tasks": ["pick_up_trash_math", "organize_books_math"],
+      "schedule": {
+        "morning": "classroom",
+        "lunch": "lounge",
+        "afternoon": "classroom"
+      }
+    },
+    {
+      "id": "staff_001",
+      "name": "Mrs. Johnson",
+      "type": "staff",
+      "role": "cafeteria",
+      "position": [700, 400],
+      "detection_range": 350,
+      "tasks": ["clean_cafeteria"],
+      "schedule": {
+        "lunch": "cafeteria",
+        "afternoon": "office"
+      }
+    },
+    {
+      "id": "principal_001",
+      "name": "Principal Davis",
+      "type": "principal",
+      "position": [100, 100],
+      "detection_range": 200,
+      "tasks": ["retrieve_item", "investigate_teacher"],
+      "schedule": {
+        "morning": "office",
+        "afternoon": "office"
+      }
+    }
+  ]
+}

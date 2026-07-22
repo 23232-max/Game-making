@@ -1,0 +1,48 @@
+[gd_scene load_steps=2 format=3 uid="uid://d123456789abc"]
+
+[ext_resource type="Script" path="res://src/game/game_manager.gd"]
+
+[node name="Main" type="Node2D"]
+script = SubResource("GDScript_gamemanager")
+
+[node name="GameManager" type="Node" parent="."]
+script = ExtResource("GameManager")
+
+[node name="Level" type="Node2D" parent="."]
+
+[node name="TileMap" type="TileMap" parent="Level"]
+
+[node name="Obstacles" type="Node2D" parent="Level"]
+
+[node name="Interactables" type="Node2D" parent="Level"]
+
+[node name="Player" type="CharacterBody2D" parent="."]
+script = ExtResource("Player")
+position = Vector2(500, 400)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+shape = SubResource("CapsuleShape2D")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player"]
+
+[node name="NPCs" type="Node2D" parent="."]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="HUD" type="Control" parent="UI"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="InventoryUI" type="Control" parent="UI"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="DialogueBox" type="Control" parent="UI"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Audio" type="Node" parent="."]
+
+[node name="MusicPlayer" type="AudioStreamPlayer" parent="Audio"]
+
+[node name="SFXPlayer" type="AudioStreamPlayer2D" parent="Audio"]

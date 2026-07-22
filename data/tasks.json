@@ -1,0 +1,37 @@
+{
+  "tasks": [
+    {
+      "id": "pick_up_trash",
+      "name": "Pick up trash",
+      "description": "Clean up trash in the classroom",
+      "type": "teacher",
+      "difficulty": 1,
+      "reward_coins": 5,
+      "reward_keys": 0,
+      "reward_answers": ["Mathematics"],
+      "time_limit": 300
+    },
+    {
+      "id": "clean_cafeteria",
+      "name": "Clean cafeteria",
+      "description": "Deep clean the entire cafeteria during break",
+      "type": "staff",
+      "difficulty": 3,
+      "reward_coins": 20,
+      "reward_keys": 1,
+      "reward_answers": [],
+      "time_limit": 600
+    },
+    {
+      "id": "retrieve_item",
+      "name": "Retrieve item",
+      "description": "Get an important item from outside school",
+      "type": "principal",
+      "difficulty": 4,
+      "reward_coins": 100,
+      "reward_keys": 0,
+      "reward_answers": ["all_subjects"],
+      "time_limit": 900
+    }
+  ]
+}
